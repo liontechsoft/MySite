@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Portfolio of Ashokkumar Marimuthu, Full-Stack Developer."
+    />
+    <title>Ashokkumar Marimuthu | Full-Stack Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="nav-wrap">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="#home" aria-label="Go to home">
+          <span class="brand-mark">AM</span>
+          <span>Ashok</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+          <span class="sr-only">Toggle menu</span>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <a class="nav-cta" href="#contact">Let's talk <span>↗</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-glow hero-glow-one"></div>
+        <div class="hero-glow hero-glow-two"></div>
+        <div class="hero-content">
+          <div class="eyebrow"><span></span> Full-Stack Developer</div>
+          <h1>Building digital<br />products that <em>matter.</em></h1>
+          <p class="hero-copy">
+            I design and develop scalable, user-focused applications with React,
+            Django, and modern cloud technologies.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#experience">Explore my work <span>↓</span></a>
+            <a class="button button-secondary" href="mailto:ashokkumarkalyanimari@gmail.com">
+              <span class="button-icon">✉</span> Email me
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>5+</strong><span>Projects</span></div>
+            <div><strong>2019</strong><span>Started</span></div>
+            <div><strong>2×</strong><span>Employee of Year</span></div>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="Portrait-style profile illustration">
+          <div class="visual-ring ring-one"></div>
+          <div class="visual-ring ring-two"></div>
+          <div class="portrait-card">
+            <div class="portrait-grid"></div>
+            <div class="portrait-orbit"></div>
+            <div class="avatar">
+              <span>AM</span>
+            </div>
+            <div class="code-chip chip-react"><span>⚛</span> React</div>
+            <div class="code-chip chip-django"><span>◆</span> Django</div>
+            <div class="code-chip chip-cloud"><span>☁</span> Cloud</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about" id="about">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2>Turning complex problems into <em>simple solutions.</em></h2>
+        </div>
+        <div class="about-grid reveal">
+          <p class="about-lead">
+            I'm a results-driven Full-Stack Developer passionate about building
+            reliable applications that solve real business problems.
+          </p>
+          <div class="about-details">
+            <p>
+              My work spans React interfaces, Django services, relational databases,
+              cloud deployment, and CI/CD. I value clean architecture, reusable
+              components, and close collaboration across teams.
+            </p>
+            <div class="education">
+              <span class="education-year">2015 — 2019</span>
+              <div>
+                <strong>B.E. Computer Science & Engineering</strong>
+                <span>Nandha College of Technology</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section projects" id="experience">
+        <div class="section-heading heading-row reveal">
+          <div>
+            <p class="section-kicker">02 / Selected work</p>
+            <h2>Projects with <em>purpose.</em></h2>
+          </div>
+          <p>Full-stack products across finance, operations, workforce management, and cloud.</p>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured reveal">
+            <div class="project-top">
+              <span class="project-number">01</span>
+              <span class="project-type">Finance Platform</span>
+            </div>
+            <div class="project-preview preview-acco">
+              <div class="mock-browser">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-content">
+                  <aside></aside>
+                  <div class="mock-main">
+                    <b></b><b></b>
+                    <div class="mock-chart">
+                      <span></span><span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Accobee</h3>
+              <p>Financial management for transactions, budgeting, ledgers, tax calculations, and audit trails.</p>
+              <div class="tags"><span>React</span><span>Django</span><span>PostgreSQL</span><span>AWS</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-number">02</span>
+              <span class="project-type">Task & Invoice</span>
+            </div>
+            <div class="project-preview preview-pgc">
+              <div class="task-board">
+                <div><small>TO DO</small><b></b><b></b></div>
+                <div><small>PROGRESS</small><b></b><b></b></div>
+                <div><small>DONE</small><b></b><b></b></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>PgCadd</h3>
+              <p>Task tracking and invoice management with roles, time logs, prioritization, and dynamic reporting.</p>
+              <div class="tags"><span>React</span><span>Django</span><span>MySQL</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-number">03</span>
+              <span class="project-type">Attendance & Payroll</span>
+            </div>
+            <div class="project-preview preview-organ">
+              <div class="organ-ui">
+                <div class="organ-calendar">
+                  <strong>October</strong>
+                  <div><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+                </div>
+                <div class="organ-status"><span>✓</span><b>Present</b></div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Organ Flow</h3>
+              <p>Attendance, leave, payroll, biometric check-in, OTP login, and real-time notifications.</p>
+              <div class="tags"><span>React</span><span>PostgreSQL</span><span>Firebase</span><span>Material UI</span></div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <span class="project-number">04</span>
+              <span class="project-type">Cloud Provisioning</span>
+            </div>
+            <div class="project-preview preview-fiber">
+              <div class="network-ui">
+                <div class="network-node"><span>AM</span></div>
+                <i></i><i></i><i></i>
+                <div class="network-node small n1">01</div>
+                <div class="network-node small n2">02</div>
+                <div class="network-node small n3">03</div>
+              </div>
+            </div>
+            <div class="project-info">
+              <h3>Fibernest</h3>
+              <p>Secure service provisioning with Azure automation, role-based access, and dynamic Django views.</p>
+              <div class="tags"><span>Django</span><span>Azure Functions</span></div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills">
+        <div class="section-heading reveal">
+          <p class="section-kicker">03 / Capabilities</p>
+          <h2>Tools, technologies, <em>& expertise.</em></h2>
+        </div>
+        <div class="skills-grid reveal">
+          <div class="skill-group">
+            <span class="skill-index">01</span>
+            <h3>Frontend</h3>
+            <div class="skill-list">
+              <span>React</span><span>JavaScript</span><span>HTML5</span>
+              <span>CSS3</span><span>Material UI</span><span>Bootstrap</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-index">02</span>
+            <h3>Backend & Data</h3>
+            <div class="skill-list">
+              <span>Python</span><span>Django</span><span>PHP</span>
+              <span>MySQL</span><span>PostgreSQL</span><span>Firebase</span>
+            </div>
+          </div>
+          <div class="skill-group">
+            <span class="skill-index">03</span>
+            <h3>Cloud & Tools</h3>
+            <div class="skill-list">
+              <span>AWS</span><span>Azure</span><span>Git / GitHub</span>
+              <span>Bitbucket</span><span>Figma</span><span>WordPress</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="achievements reveal">
+          <div class="achievement">
+            <span>🏅</span>
+            <div><strong>Employee of the Year</strong><small>2023 & 2024</small></div>
+          </div>
+          <div class="achievement">
+            <span>🥇</span>
+            <div><strong>District Quiz Winner</strong><small>First Prize</small></div>
+          </div>
+          <div class="achievement">
+            <span>🧠</span>
+            <div><strong>Technical Presenter</strong><small>College Symposiums</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-inner reveal">
+          <p class="section-kicker">04 / Get in touch</p>
+          <h2>Have an idea?<br /><em>Let's build it.</em></h2>
+          <a class="contact-email" href="mailto:ashokkumarkalyanimari@gmail.com">
+            ashokkumarkalyanimari@gmail.com <span>↗</span>
+          </a>
+          <div class="contact-meta">
+            <a href="tel:+919843059736">+91 98430 59736</a>
+            <span>Tirupur, Tamil Nadu</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <a class="brand" href="#home"><span class="brand-mark">AM</span><span>Ashok</span></a>
+        <p>© <span id="year"></span> Ashokkumar Marimuthu</p>
+        <a class="back-top" href="#home" aria-label="Back to top">↑</a>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
